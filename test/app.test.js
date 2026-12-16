@@ -172,7 +172,7 @@ test('checkout (pages en cache) : dons et adhésions renvoyés vers leur campagn
 
   res = await post('/api/helloasso/checkout', { amount: 25, name: 'A B', email: 'a@b.fr' });
   assert.equal(res.status, 200);
-  assert.equal((await res.json()).redirectUrl, 'https://www.helloasso.com/associations/education-solidaire/adhesions/adhesion-unisson-2026-2027');
+  assert.equal((await res.json()).redirectUrl, 'https://www.helloasso.com/associations/education-solidaire/adhesions/adhesion-unisson');
 });
 
 test('la CSP autorise les gestionnaires inline du site (onclick)', async () => {

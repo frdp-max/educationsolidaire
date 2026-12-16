@@ -150,7 +150,7 @@ app.post('/api/helloasso/checkout', (req, res) => {
       ? process.env.HELLOASSO_DONATION_FORM_URL ||
         'https://www.helloasso.com/associations/education-solidaire/formulaires/1'
       : process.env.HELLOASSO_MEMBERSHIP_FORM_URL ||
-        'https://www.helloasso.com/associations/education-solidaire/adhesions/adhesion-unisson-2026-2027',
+        'https://www.helloasso.com/associations/education-solidaire/adhesions/adhesion-unisson',
   });
 });
 
