@@ -24,7 +24,7 @@
 - **Frontend** : HTML5 sémantique, CSS3 moderne (variables CSS, flexbox/grid responsive), Vanilla JavaScript (sans framework lourd pour un temps de chargement optimal et un SEO maximal).
 - **Backend** : Node.js (v18+) avec Express configuré en modules ECMAScript (`"type": "module"`).
 - **Sécurité** : `helmet` (avec CSP configuré pour autoriser Google Fonts, FontAwesome, HelloAsso), `cors`, `morgan`, `dotenv`.
-- **Intégrations** : HelloAsso : dons et adhésions via les campagnes HelloAsso (dons → `formulaires/1`, seule à émettre les reçus fiscaux ; adhésions → `adhesions/adhesion-unisson-2026-2027`, à renouveler chaque automne) ; API v5 (OAuth2) pour la jauge et la relecture des webhooks, Brevo / SMTP pour les alertes urgences.
+- **Intégrations** : HelloAsso : dons et adhésions via les campagnes HelloAsso (dons → `formulaires/1`, seule à émettre les reçus fiscaux ; adhésions → `adhesions/adhesion-unisson`, valable jusqu'au 31/12/2027 ; ouvrir le 1er octobre 2027 la campagne suivante (valable jusqu'au 31/12/2028) et mettre à jour ce lien) ; API v5 (OAuth2) pour la jauge et la relecture des webhooks, Brevo / SMTP pour les alertes urgences.
 - **Infrastructure** : Docker & Docker Compose, Nginx Reverse Proxy avec HTTP/2 et SSL Let's Encrypt automatique (Certbot), hébergé sur VPS Ubuntu OVH (`51.178.47.78`).
 
 ### Arborescence des Fichiers Clés
