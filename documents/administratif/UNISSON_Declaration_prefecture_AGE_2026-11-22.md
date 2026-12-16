@@ -58,6 +58,8 @@ Informations à saisir :
 
 ## 3. Après le dépôt
 
+> **Déclaration déposée en ligne le 16 décembre 2026** par le Président (e-modification : volets C « objet » et F « dispositions statutaires », publication au JOAFE demandée). Récapitulatif rangé sous `UNISSON_Declaration_prefecture_AGE_2026-11-22_recapitulatif.pdf` (non versionné) et sur le Drive. Registre spécial, ligne n° 2 : date de déclaration remplie.
+
 - [ ] **Récépissé** : il arrive par courriel ou par courrier. Le conserver avec les originaux signés.
 - [ ] **Registre spécial** (document 04, ligne n° 2) : remplir la date de déclaration, puis la date du récépissé, et viser.
 - [ ] **Insee** : aucune déclaration si l'activité principale (code APE) ne change pas. À vérifier : la mission est inchangée.
