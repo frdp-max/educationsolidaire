@@ -1,6 +1,7 @@
 const DATE = '___/___/2026';
 const P = 'Sabri TOUJANI', T = 'Tahar BENHALIMA';
 const HOUR = '___h___';
+const DATE27 = '___/___/2027';
 
 module.exports = [
   // ------------------------------------------------------------------ 18
@@ -256,42 +257,42 @@ module.exports = [
   {
     code: '26', file: 'Kit_Assemblee_Generale', kicker: 'Phase 3 · fiche 3.11 · articles 12 à 14 des statuts',
     title: 'Kit d\'Assemblée Générale Ordinaire',
-    meta: 'Convocation · Pouvoir · Feuille de présence · Procès-verbal · Pour l\'AGO d\'élargissement du Conseil et d\'approbation du règlement intérieur',
+    meta: 'Convocation · Pouvoir · Feuille de présence · Procès-verbal · Pour la première AGO (avant le 1er juillet 2027) : approbation du règlement intérieur et élection d\'administrateurs · Aligné sur les statuts modifiés le 22 novembre 2026',
     blocks: [
       ['h1', '1. Convocation'],
-      ['p', 'Gennevilliers, le [date — au moins 7 jours avant l\'Assemblée]'],
+      ['p', 'Gennevilliers, le [date — au moins 15 jours avant l\'Assemblée]'],
       ['p', 'Madame, Monsieur, chère adhérente, cher adhérent,'],
-      ['p', `Vous êtes convoqué(e) à l'**Assemblée Générale Ordinaire** de l'association UNISSON — Association Éducation Solidaire, qui se tiendra le ${DATE} à ${HOUR}, au [lieu], avec l'ordre du jour suivant :`],
-      ['ol', ['Rapport moral du Président', 'Rapport financier du Trésorier, point sur la collecte du premier palier de 18 000 € et sur le Fonds de Premier Secours Social', 'Approbation du règlement intérieur établi par le Conseil d\'Administration', 'Élection de trois administrateurs', 'Questions diverses']],
-      ['p', 'Seuls les membres majeurs à jour de leur cotisation peuvent voter. Si vous ne pouvez pas être présent(e), vous pouvez donner pouvoir à un autre membre au moyen du formulaire joint (deux pouvoirs au plus par membre présent). Les candidatures au Conseil d\'Administration sont à adresser au Président avant le ___/___/2026.'],
+      ['p', `Vous êtes convoqué(e) à l'**Assemblée Générale Ordinaire** de l'association UNISSON — Association Éducation Solidaire, qui se tiendra le ${DATE27} à ${HOUR}, au [lieu], avec l'ordre du jour suivant :`],
+      ['ol', ['Rapport moral du Président', 'Rapport financier d\'étape du Trésorier : collecte du premier palier de 18 000 €, cotisations, budget de fonctionnement', 'Approbation du règlement intérieur établi par le Conseil d\'Administration', 'Élection d\'administrateurs, dans les limites de l\'article 9 des statuts', 'Questions diverses']],
+      ['p', 'Votent les membres majeurs, à jour de leur cotisation et membres depuis au moins six mois à la date de la présente convocation (un mois pour les Assemblées convoquées avant le 1er juillet 2027). Si vous ne pouvez pas être présent(e), vous pouvez donner pouvoir à un autre membre au moyen du formulaire joint (un pouvoir au plus par membre présent). Les candidatures au Conseil d\'Administration sont à adresser par écrit au Président au moins dix jours avant l\'Assemblée, soit avant le ___/___/2027 ; sont éligibles les membres majeurs à jour de leur cotisation et membres depuis au moins trois mois (élections organisées avant le 1er janvier 2028).'],
       ['p', `${P}, Président`],
       ['h1', '2. Pouvoir'],
-      ['p', 'Je soussigné(e) ______________________________, membre à jour de ma cotisation, donne pouvoir à ______________________________, membre de l\'association, pour me représenter à l\'Assemblée Générale Ordinaire du ___/___/2026, prendre part aux délibérations et voter en mon nom sur les questions inscrites à l\'ordre du jour.'],
-      ['p', 'Fait à ______________, le ___/___/2026 — signature précédée de la mention « Bon pour pouvoir » :'],
+      ['p', 'Je soussigné(e) ______________________________, membre à jour de ma cotisation, donne pouvoir à ______________________________, membre de l\'association, pour me représenter à l\'Assemblée Générale Ordinaire du ___/___/2027, prendre part aux délibérations et voter en mon nom sur les questions inscrites à l\'ordre du jour.'],
+      ['p', 'Fait à ______________, le ___/___/2027 — signature précédée de la mention « Bon pour pouvoir » :'],
       ['space', 500],
       ['break'],
       ['h1', '3. Feuille de présence'],
-      ['p', `Assemblée Générale Ordinaire du ${DATE}`],
+      ['p', `Assemblée Générale Ordinaire du ${DATE27}`],
       ['table', ['Nom et prénom', 'Formule d\'adhésion', 'Signature', 'Pouvoir reçu de', 'Signature'], [
         ...Array.from({ length: 14 }, () => ['', '', '', '', '']),
       ], [2600, 1700, 1700, 2100, 1538]],
       ['fields', ['Membres présents', 'Membres représentés', 'Total des voix']],
       ['break'],
       ['h1', '4. Procès-verbal'],
-      ['p', `Le ${DATE} à ${HOUR}, les membres de l'association se sont réunis en Assemblée Générale Ordinaire au [lieu], sur convocation du Président adressée le ${DATE}. ______ membres sont présents et ______ représentés, soit ______ voix, d'après la feuille de présence annexée. L'Assemblée est présidée par ${P} ; ______________________ est désigné(e) secrétaire de séance.`],
+      ['p', `Le ${DATE27} à ${HOUR}, les membres de l'association se sont réunis en Assemblée Générale Ordinaire au [lieu], sur convocation du Président adressée le ${DATE27}. ______ membres sont présents et ______ représentés, soit ______ voix, d'après la feuille de présence annexée. L'Assemblée est présidée par ${P} ; ______________________ est désigné(e) secrétaire de séance.`],
       ['h3', 'Résolution 1 — Rapport moral'],
       ['p', 'Après présentation, l\'Assemblée approuve le rapport moral. Pour ___ · contre ___ · abstention ___.'],
       ['h3', 'Résolution 2 — Rapport financier'],
       ['p', 'Après présentation, l\'Assemblée approuve le rapport financier. Pour ___ · contre ___ · abstention ___.'],
       ['h3', 'Résolution 3 — Règlement intérieur'],
-      ['p', 'L\'Assemblée approuve le règlement intérieur établi par le Conseil d\'Administration du ___/___/2026, conformément à l\'article 18 des statuts. Pour ___ · contre ___ · abstention ___.'],
+      ['p', 'L\'Assemblée approuve le règlement intérieur établi par le Conseil d\'Administration du ___/___/2027, conformément à l\'article 18 des statuts. Pour ___ · contre ___ · abstention ___.'],
       ['h3', 'Résolution 4 — Élection des administrateurs'],
       ['table', ['Candidat(e)', 'Voix obtenues', 'Élu(e)'], [['', '', '☐'], ['', '', '☐'], ['', '', '☐'], ['', '', '☐']], [5038, 2300, 2300]],
       ['h3', 'Questions diverses'],
       ['lines', 2],
       ['p', 'L\'ordre du jour étant épuisé, la séance est levée à ___h___.'],
       ['sign', [`Le Président — ${P}`, 'Le secrétaire de séance']],
-      ['box', 'Après l\'Assemblée : réunir le nouveau Conseil pour élire le Bureau (dont un Secrétaire distinct), consigner les changements au registre spécial (document 04) et les **déclarer en préfecture sous trois mois**, avec la nouvelle liste des dirigeants (document 02).', 'warm'],
+      ['box', 'Jusqu\'au palier de majorité élue (11 juillet 2029 ou vingt-cinq membres votants), le nombre d\'administrateurs élus ne peut dépasser celui des fondateurs en fonction (article 9 des statuts). Le Bureau, prorogé par l\'AGE du 22 novembre 2026, reste en place ; le Conseil peut le compléter d\'un Secrétaire ou d\'un Vice-Président. Après l\'Assemblée : consigner tout changement d\'administrateur au registre spécial (document 04) et le **déclarer en préfecture sous trois mois**, avec la nouvelle liste des dirigeants (document 02).', 'warm'],
     ],
   },
 ];

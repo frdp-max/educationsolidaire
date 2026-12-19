@@ -40,7 +40,10 @@ module.exports = {
       row('23', 'Fiche de sortie', '3.10', 'Clôture de chaque prise en charge', 'Imprimer', ''),
       row('24', 'Registre des prises en charge', '3.12', 'Compteur du fonds d\'urgence', 'Ouvrir à l\'activation', ''),
       row('25', 'Fiche d\'affectation du matériel', '3.1 à 3.3', 'Dotation des bénévoles, carnet de bord du véhicule', 'Remplir à chaque remise', ''),
-      row('26', 'Kit d\'Assemblée Générale', '3.11', 'AGO d\'élargissement du CA', 'Convoquer 7 jours avant', ''),
+      row('26', 'Kit d\'Assemblée Générale', '3.11', 'AGO d\'élargissement du CA', 'Convoquer 15 jours avant', ''),
+      row('27', 'Projet de statuts modifiés', '—', 'AGE du 22 novembre 2026', 'Adopté, déclaré le 16/12/2026', ''),
+      row('28', 'Kit d\'AGE de modification des statuts', '—', 'AGE du 22 novembre 2026', 'Utilisé', ''),
+      row('29', 'PV du Conseil d\'Administration n° 2', 'FdR v2.0', 'Admissions, exercice, budget révisé, palier intermédiaire, RI, AGO', 'Tenir le CA en janvier 2027, voter, signer', ''),
     ], [600, 2700, 1100, 2500, 2138, 600]],
     ['h2', 'Hors de ce dossier'],
     ['ul', [
