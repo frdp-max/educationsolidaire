@@ -44,6 +44,7 @@ module.exports = {
       row('27', 'Projet de statuts modifiés', '—', 'AGE du 22 novembre 2026', 'Adopté, déclaré le 16/12/2026', ''),
       row('28', 'Kit d\'AGE de modification des statuts', '—', 'AGE du 22 novembre 2026', 'Utilisé', ''),
       row('29', 'PV du Conseil d\'Administration n° 2', 'FdR v2.0', 'Admissions, exercice, budget révisé, palier intermédiaire, RI, AGO', 'Tenir le CA en janvier 2027, voter, signer', ''),
+      row('30', 'Convocation au Conseil d\'Administration n° 2', 'RI art. 7', 'Ordre du jour et pièces jointes du CA n° 2', 'Envoyer au moins 7 jours avant la séance', ''),
     ], [600, 2700, 1100, 2500, 2138, 600]],
     ['h2', 'Hors de ce dossier'],
     ['ul', [
