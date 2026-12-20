@@ -14,7 +14,7 @@ const doc = {
   meta: `Établie le 19 décembre 2026 · À valider en Conseil d'Administration · Diffusion : Bureau, futurs bénévoles et partenaires · Président : ${P} · Trésorier et Secrétaire : ${T}`,
   blocks: [
     ['box', [
-      '**Ce qui change par rapport à la version 1.0.** La stratégie a été recentrée en octobre 2026 : la priorité n° 1 est le **premier secours social** (mise à l\'abri et repas d\'urgence), financé par un **premier palier de 18 000 €** (budget de 17 570 €) collecté sur HelloAsso. La permanence d\'écoute 7j/7 devient un objectif de moyen terme, le Café Solidaire et l\'Épicerie Solidaire restent **en projet**. Les statuts ont été modifiés par l\'Assemblée Générale Extraordinaire du 22 novembre 2026. Les phases sont redatées sur le calendrier réel.',
+      '**Ce qui change par rapport à la version 1.0.** La stratégie a été recentrée en octobre 2026 : la priorité n° 1 est le **premier secours social** (mise à l\'abri et repas d\'urgence), financé par un **premier palier de 18 000 €** (budget de 17 870 €) collecté sur HelloAsso. La permanence d\'écoute 7j/7 devient un objectif de moyen terme, le Café Solidaire et l\'Épicerie Solidaire restent **en projet**. Les statuts ont été modifiés par l\'Assemblée Générale Extraordinaire du 22 novembre 2026. Les phases sont redatées sur le calendrier réel.',
       '**Règle de communication.** Aucune action n\'est encore opérationnelle. Ne jamais annoncer de permanence 7j/7, d\'astreinte, de partenariat ou d\'agrément non obtenus (l\'agrément ESUS ne l\'est pas). Tout support renvoie vers le 115, le 3919, le 119, le 17 et le 112 en cas de danger.',
     ], 'warm'],
 
@@ -170,7 +170,7 @@ const doc = {
       ['2.11', 'Convoquer et tenir la première AGO (avant le 1er juillet 2027) : approbation du RI, rapport d\'étape, budget, élection d\'administrateurs si candidats', 'P', 'Mai → juin', 'PV d\'AGO + feuille de présence', '80 €'],
     ], [600, 4300, 700, 1200, 1900, 938]],
     ['box', [
-      '**Arbitrage à soumettre au CA : un palier intermédiaire ?** Le PV du CA n° 1 subordonne toute mise à l\'abri au palier complet de 18 000 €, dont 11 100 € pour le véhicule. Si le véhicule n\'est pas financé à mi-2027, le CA peut délibérer sur une activation sans véhicule (transport en commun ou taxi payé par l\'association) dès que sont réunis l\'équipe (1 140 €), la liaison (1 330 €) et le fonds (4 000 €), soit 6 470 €. Toute réaffectation respecte l\'objet de la collecte et les donateurs en sont informés.',
+      '**Arbitrage à soumettre au CA : un palier intermédiaire ?** Le PV du CA n° 1 subordonne toute mise à l\'abri au palier complet de 18 000 €, dont 11 400 € pour le véhicule. Si le véhicule n\'est pas financé à mi-2027, le CA peut délibérer sur une activation sans véhicule (transport en commun ou taxi payé par l\'association) dès que sont réunis l\'équipe (1 140 €), la liaison (1 330 €) et le fonds (4 000 €), soit 6 470 €. Toute réaffectation respecte l\'objet de la collecte et les donateurs en sont informés.',
     ], 'warm'],
     ['p', '**Jalon de sortie de phase 2 :** palier réuni ou palier intermédiaire voté · 4 bénévoles engagés et formés à l\'écoute · CCAS rencontré · 2 hôtels prêts à signer · RI adopté · AGO tenue.'],
 
@@ -181,7 +181,7 @@ const doc = {
       ['3.2', 'Équiper la liaison : téléphone et forfait de l\'équipe, tablette pour les fiches de liaison, radios, trousse de secours, lampes (document 25)', 'T', 'Fiches d\'affectation', '980 €'],
       ['3.3', 'Assurance RC et protection juridique, 12 mois (ligne du palier : renouvellement du contrat déjà souscrit, à confirmer en CA)', 'P', 'Attestation', '350 €'],
       ['3.4', 'Provisionner le Fonds de Premier Secours Social sur une ligne dédiée', 'T', 'Écriture comptable', '4 000 €'],
-      ['3.5', 'Acheter le véhicule 7 places d\'occasion révisé, l\'assurer pour le transport de personnes par des conducteurs bénévoles désignés (délibération du CA, plus de 1 000 €)', 'P + T', 'Facture, carte grise, attestation', '11 100 €'],
+      ['3.5', 'Acheter le véhicule 7 places d\'occasion révisé, l\'assurer pour le transport de personnes par des conducteurs bénévoles désignés (délibération du CA, plus de 1 000 €)', 'P + T', 'Facture, carte grise, attestation', '11 400 €'],
       ['3.6', 'Signer 2 conventions d\'hébergement d\'urgence (document 21)', 'P', '2 conventions signées', '0 €'],
       ['3.7', 'Obtenir du CCAS une convention ou un protocole écrit de transmission des fiches de liaison (document 22)', 'P', 'Convention ou courrier', '0 €'],
       ['3.8', 'Adopter en CA le protocole de mise à l\'abri (document 18) et les fiches d\'intervention, de prise en charge et de sortie (documents 19, 20, 23)', 'B', 'PV de CA', '50 €'],
@@ -192,7 +192,7 @@ const doc = {
       '**Quatre critères cumulatifs** : ancrage à Gennevilliers ou orientation par un partenaire ; urgence immédiate avérée ; absence de solution publique instantanée, tracée (heure d\'appel au 115, réponse) ; engagement écrit de la personne à se présenter au relais social.',
       '**Exclusions** : mineur non accompagné (119, ASE, Parquet) ; urgence médicale (15) ; danger imminent avec auteur présent (17) ; demande de logement durable (SIAO, CCAS).',
       '**Déroulé** : qualification par le binôme → autorisation d\'un dirigeant → hôtel conventionné avec bon de prise en charge, repas et kit d\'hygiène → consentement écrit → fiche de liaison au CCAS et appel au 115 le premier jour ouvré → prolongation jour par jour → **sortie obligatoire à J+15**.',
-      '**Coût de référence** : 110 € par jour et par famille (chambre 85 €, repas et hygiène 25 €) ; socle de 5 familles × 5 jours, plus une marge pour les délais de relais. À 70 % de consommation du fonds (2 800 €), le Bureau se réunit ; le fonds ne passe jamais sous zéro.',
+      '**Coût de référence** : 120 € par jour et par famille (chambre 85 €, repas et hygiène 35 €) ; socle de 5 familles × 5 jours, plus une marge pour les délais de relais. À 70 % de consommation du fonds (2 800 €), le Bureau se réunit ; le fonds ne passe jamais sous zéro.',
     ]],
     ['h2', '8.2 Sécurité de l\'équipe'],
     ['ul', [
@@ -245,11 +245,11 @@ const doc = {
     ['h1', '12. Budget'],
     ['h2', '12.1 Premier palier — lancement de la mise à l\'abri (PV du CA n° 1)'],
     ['table', ['Poste', 'Montant', 'Contenu'], [
-      ['Mobilité solidaire', '11 100 €', 'Véhicule 7 places d\'occasion révisé (8 000 €), carte grise, mise en service et marquage (600 €), assurance transport de personnes 12 mois (1 000 €), carburant (1 000 €) et entretien (500 €)'],
-      ['Fonds de Premier Secours Social', '4 000 €', '5 familles × 5 jours à 110 €, marge pour les délais de relais, kits d\'hygiène et de puériculture'],
+      ['Mobilité solidaire', '11 400 €', 'Véhicule 7 places essence Crit\'Air 1 d\'occasion, révisé et garanti, autorisé dans la ZFE du Grand Paris (8 000 €), carte grise, mise en service et marquage (600 €), assurance transport de personnes 12 mois (1 300 €), carburant (1 000 €) et entretien (500 €)'],
+      ['Fonds de Premier Secours Social', '4 000 €', '5 familles × 5 jours à 120 €, marge pour les délais de relais, kits d\'hygiène et de puériculture'],
       ['Équipe d\'intervention', '1 140 €', 'PSC1, médiation de crise et désescalade pour 4 bénévoles, tenues et badges'],
       ['Liaison, sécurité et assurance', '1 330 €', 'Téléphone et forfait 12 mois, tablette, radios, trousse de secours, lampes (980 €) ; assurance RC et protection juridique 12 mois (350 €)'],
-      ['**Total**', '**17 570 €**', 'Arrondi à 18 000 € pour la collecte'],
+      ['**Total**', '**17 870 €**', 'Arrondi à 18 000 € pour la collecte'],
     ], [2600, 1300, 5738]],
     ['h2', '12.2 Fonctionnement de la première année'],
     ['p', 'Le PV du CA n° 1 a voté une enveloppe de fonctionnement de **3 930 €** (phases 1, 2, 4 et 5 de la version 1.0). Avec la nouvelle stratégie, une partie est sans objet ou couverte par le palier : la v2.0 propose au CA de la réviser comme suit.'],
@@ -270,7 +270,7 @@ const doc = {
     ['table', ['Source', 'Au 19/12/2026', 'Objectif juin 2027'], [
       ['Dons « premier palier » (HelloAsso)', '157 €', 'Palier intermédiaire de 6 470 € au moins'],
       ['Cotisations (adhésions HelloAsso)', 'À reporter depuis HelloAsso', '20 adhérents'],
-      ['Mécénat d\'entreprises', '0 €', 'Financement du véhicule (11 100 €)'],
+      ['Mécénat d\'entreprises', '0 €', 'Financement du véhicule (11 400 €)'],
       ['Subventions', '0 €', '3 dossiers déposés'],
     ], [3800, 2600, 3238]],
     ['box', 'Les cotisations financent le fonctionnement ; les dons du palier sont affectés au palier et suivis sur une ligne distincte du tableur. La cotisation n\'ouvre pas droit au reçu fiscal ; le reçu ne porte que sur les dons, sous réserve de la réponse au rescrit.', 'note'],

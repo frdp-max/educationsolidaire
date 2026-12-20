@@ -59,7 +59,7 @@ module.exports = {
     ['p', VOTE],
 
     ['h2', 'Résolution 4 — Budget de fonctionnement révisé'],
-    ['p', 'Le Conseil révise le budget de fonctionnement de la première année voté par la résolution 2 du CA n° 1 (3 930 €), une partie étant devenue sans objet ou couverte par le premier palier. Le budget du premier palier (17 570 €) est inchangé.'],
+    ['p', 'Le Conseil révise le budget de fonctionnement de la première année voté par la résolution 2 du CA n° 1 (3 930 €), une partie étant devenue sans objet ou couverte par le premier palier. Il prend acte de l\'actualisation du budget du premier palier à 17 870 € (véhicule essence Crit\'Air 1 et son assurance : 11 400 € ; repas et hygiène à 35 € par jour et par famille), l\'objectif de collecte restant fixé à 18 000 €.'],
     ['table', ['Poste', 'Montant', 'Commentaire'], [
       ['Assurance responsabilité civile (contrat souscrit)', '______ €', 'Prime réelle'],
       ['Frais bancaires', '120 €', ''],
@@ -76,7 +76,7 @@ module.exports = {
     ['p', `Tout excédent est affecté aux réserves impartageables (article 15 bis des statuts). ${VOTE}`],
 
     ['h2', 'Résolution 5 — Palier intermédiaire'],
-    ['p', 'La résolution 2 du CA n° 1 subordonne toute mise à l\'abri à la réunion du premier palier complet (18 000 €), dont 11 100 € pour le véhicule. Afin de ne pas différer indéfiniment la mission prioritaire si le véhicule n\'est pas financé, le Conseil décide (une seule option) :'],
+    ['p', 'La résolution 2 du CA n° 1 subordonne toute mise à l\'abri à la réunion du premier palier complet (18 000 €), dont 11 400 € pour le véhicule. Afin de ne pas différer indéfiniment la mission prioritaire si le véhicule n\'est pas financé, le Conseil décide (une seule option) :'],
     ['ul', [
       '☐ **Option A** : un **palier intermédiaire de 6 470 €** est créé, correspondant à l\'équipe d\'intervention (1 140 €), à la liaison, la sécurité et l\'assurance (1 330 €) et au Fonds de Premier Secours Social (4 000 €). Une fois ce palier réuni, et sous réserve des autres conditions du protocole (bénévoles formés, conventions hôtelières, relais CCAS), le Conseil pourra activer la mise à l\'abri sans véhicule, les déplacements étant assurés par les transports en commun ou par taxi réglé par l\'association. Les dons suivants financent le véhicule. Les donateurs en sont informés sur la page de la campagne.',
       '☐ **Option B** : la règle du palier complet est maintenue ; la question sera réexaminée au Conseil du ___/___/2027.',
