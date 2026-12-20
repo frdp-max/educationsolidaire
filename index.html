@@ -75,7 +75,7 @@
                 "name": "À quoi servira mon don ?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Votre don contribue d'abord au premier palier de 18 000 € qui lancera le premier secours social : une équipe de 4 bénévoles formés, un véhicule 7 places pour accompagner les familles, les outils de liaison et un fonds pour mettre à l'abri à l'hôtel les 5 premières familles, avec repas et kits d'hygiène, en lien avec le 115 et le CCAS. Il soutient aussi la création du Café Solidaire et de l'Épicerie Solidaire."
+                    "text": "Votre don contribue d'abord à la première étape de 6 470 € qui lancera le premier secours social : une équipe de 4 bénévoles formés, les outils de liaison et un fonds pour mettre à l'abri à l'hôtel les 5 premières familles, avec repas et kits d'hygiène, en lien avec le 115 et le CCAS. Les dons suivants financeront un véhicule 7 places pour accompagner les familles (premier palier complet : 18 000 €). Il soutient aussi la création du Café Solidaire et de l'Épicerie Solidaire."
                 }
             },
             {
@@ -2016,6 +2016,8 @@
             width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
             background: var(--uni-lilac-light); color: var(--uni-purple-mid); font-size: 1.25rem; margin-bottom: 1rem;
         }
+        .palier-card-step { display: inline-block; margin-bottom: .6rem; padding: .2rem .65rem; border-radius: 999px; background: var(--uni-lilac-light); color: var(--uni-deep-purple); font: 700 .75rem 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: .05em; }
+        .palier-card-step.step-2 { background: #FFF1E3; }
         .palier-card-amount { font: 800 1.7rem/1 'Montserrat', sans-serif; color: var(--uni-deep-purple); margin-bottom: .35rem; }
         .palier-card h3 { font-size: 1.08rem; color: var(--uni-deep-purple); margin-bottom: .6rem; }
         .palier-card p { font-size: .92rem; color: var(--uni-text-muted); line-height: 1.55; }
@@ -2142,7 +2144,7 @@
         <div class="urgent-bar-content">
             <div class="urgent-bar-text">
                 <span class="urgent-pulse-dot"></span>
-                <span><strong>Association en lancement :</strong> 18 000 € pour lancer la mise à l'abri des familles en détresse à Gennevilliers. <a href="#premier-palier" style="color: inherit; text-decoration: underline;">Le premier palier</a></span>
+                <span><strong>Association en lancement :</strong> 6 470 € pour lancer la mise à l'abri des familles en détresse à Gennevilliers. <a href="#premier-palier" style="color: inherit; text-decoration: underline;">Le premier palier</a></span>
             </div>
             <div class="urgent-bar-actions">
                 <button onclick="openCheckoutModal('Don au Fonds d\'Urgence Sociale', 50, 'donation')" class="btn-urgent-donate">
@@ -2217,8 +2219,8 @@
     <div class="stats-bar">
         <div class="stats-grid">
             <div class="stat-item">
-                <span class="stat-number">18 000 €</span>
-                <span class="stat-label">Premier palier pour lancer la mise à l'abri</span>
+                <span class="stat-number">6 470 €</span>
+                <span class="stat-label">Première étape pour lancer la mise à l'abri</span>
             </div>
             <div class="stat-item">
                 <span class="stat-number">2 Projets</span>
@@ -2357,52 +2359,43 @@
             <div class="palier-hero">
                 <div>
                     <span class="section-tag"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Objectif de lancement</span>
-                    <h2 id="palier-title">Premier palier : <em>18 000 €</em> pour lancer la mise à l'abri</h2>
-                    <p>Pour démarrer son projet prioritaire, UNISSON doit d'abord se doter de sa propre capacité d'intervention : <strong>une équipe formée, un véhicule pour accompagner les familles et un fonds pour régler leurs premières nuits d'hôtel et leurs repas</strong>, en attendant le relais du 115 et du CCAS.</p>
-                    <p style="margin-top: .8rem;">Ce budget est une estimation établie à partir des prix pratiqués en Île-de-France ; il sera ajusté sur devis avant chaque dépense. Dès qu'il sera réuni, le dispositif pourra commencer.</p>
+                    <h2 id="palier-title">Première étape : <em>6 470 €</em> pour lancer la mise à l'abri</h2>
+                    <p>Pour démarrer son projet prioritaire, UNISSON doit d'abord se doter de sa propre capacité d'intervention : <strong>une équipe formée, les outils pour la joindre et un fonds pour régler les premières nuits d'hôtel et les repas des familles</strong>, en attendant le relais du 115 et du CCAS. Les familles seront d'abord accompagnées en transports en commun ou en taxi payé par l'association ; les dons suivants financeront un véhicule 7 places.</p>
+                    <p style="margin-top: .8rem;">Ce budget est une estimation établie à partir des prix pratiqués en Île-de-France ; il sera ajusté sur devis avant chaque dépense. Dès la première étape réunie, une fois les bénévoles formés et les premiers hôtels engagés, la mise à l'abri pourra commencer.</p>
                 </div>
                 <div class="palier-gauge">
-                    <span class="palier-gauge-label">Collecte du premier palier</span>
+                    <span class="palier-gauge-label" id="palierLabel">Collecte de la première étape</span>
                     <div class="palier-gauge-figures">
-                        <span class="palier-gauge-raised" id="palierRaised">18 000 €</span>
+                        <span class="palier-gauge-raised" id="palierRaised">6 470 €</span>
                         <span class="palier-gauge-goal" id="palierGoalText">à réunir</span>
                     </div>
-                    <div class="palier-track" role="progressbar" id="palierBar" aria-label="Progression de la collecte du premier palier" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <div class="palier-track" role="progressbar" id="palierBar" aria-label="Progression de la collecte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
                         <div class="palier-fill" id="palierFill"></div>
                     </div>
                     <p class="palier-gauge-note" id="palierNote">La collecte est ouverte : chaque don nous rapproche du lancement.</p>
                     <button onclick="openCheckoutModal('Premier palier - Lancement de la mise à l\'abri', 50, 'donation')" class="btn-portal btn-palier">
-                        <i class="fa-solid fa-heart" aria-hidden="true"></i> Contribuer au premier palier
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i> Contribuer à la mise à l'abri
                     </button>
                 </div>
             </div>
 
             <div class="palier-grid">
                 <article class="palier-card">
-                    <div class="palier-card-icon"><i class="fa-solid fa-van-shuttle" aria-hidden="true"></i></div>
-                    <div class="palier-card-amount">11 400 €</div>
-                    <h3>Mobilité solidaire</h3>
-                    <p>Un véhicule 7 places pour accompagner dignement un parent, ses enfants et leurs bagages jusqu'à l'hébergement, y compris la nuit.</p>
-                    <ul>
-                        <li>Véhicule essence Crit'Air 1 d'occasion, révisé et garanti (8 000 €), autorisé dans la ZFE du Grand Paris</li>
-                        <li>Carte grise, mise en service et marquage</li>
-                        <li>Assurance transport de personnes par des bénévoles (12 mois)</li>
-                        <li>Carburant et entretien de la 1<sup>re</sup> année</li>
-                    </ul>
-                </article>
-                <article class="palier-card">
                     <div class="palier-card-icon" style="background: #FFF1E3; color: var(--uni-deep-purple);"><i class="fa-solid fa-hotel" aria-hidden="true"></i></div>
+                    <span class="palier-card-step">Étape 1</span>
                     <div class="palier-card-amount">4 000 €</div>
                     <h3>Fonds de premier secours</h3>
                     <p>La mise à l'abri des <strong>5 premières familles</strong> : 120 € par jour et par famille (chambre familiale à 85 €, repas et hygiène à 35 €).</p>
                     <ul>
                         <li>5 jours d'hôtel et de repas par famille</li>
                         <li>Marge pour les délais de relais 115 / CCAS</li>
+                        <li>Dont 400 € pour les trajets en taxi ou en transports en commun, en attendant le véhicule</li>
                         <li>Kits d'hygiène et de puériculture</li>
                     </ul>
                 </article>
                 <article class="palier-card">
                     <div class="palier-card-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+                    <span class="palier-card-step">Étape 1</span>
                     <div class="palier-card-amount">1 140 €</div>
                     <h3>Équipe d'intervention</h3>
                     <p>4 bénévoles, 2 femmes et 2 hommes, qui interviendront toujours en binôme.</p>
@@ -2414,6 +2407,7 @@
                 </article>
                 <article class="palier-card">
                     <div class="palier-card-icon"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i></div>
+                    <span class="palier-card-step">Étape 1</span>
                     <div class="palier-card-amount">1 330 €</div>
                     <h3>Liaison, sécurité &amp; assurance</h3>
                     <p>Les outils pour joindre l'équipe, travailler avec les services sociaux et protéger chacun, bénévoles comme personnes accompagnées.</p>
@@ -2424,8 +2418,21 @@
                         <li>Assurance responsabilité civile et protection juridique de l'association (12 mois)</li>
                     </ul>
                 </article>
+                <article class="palier-card">
+                    <div class="palier-card-icon"><i class="fa-solid fa-van-shuttle" aria-hidden="true"></i></div>
+                    <span class="palier-card-step step-2">Étape 2</span>
+                    <div class="palier-card-amount">11 400 €</div>
+                    <h3>Mobilité solidaire</h3>
+                    <p>Un véhicule 7 places pour accompagner dignement un parent, ses enfants et leurs bagages jusqu'à l'hébergement, y compris la nuit.</p>
+                    <ul>
+                        <li>Véhicule essence Crit'Air 1 d'occasion, révisé et garanti (8 000 €), autorisé dans la ZFE du Grand Paris</li>
+                        <li>Carte grise, mise en service et marquage</li>
+                        <li>Assurance transport de personnes par des bénévoles (12 mois)</li>
+                        <li>Carburant et entretien de la 1<sup>re</sup> année</li>
+                    </ul>
+                </article>
             </div>
-            <p class="palier-total">Budget chiffré : <strong>17 870 €</strong>, arrondi à <strong>18 000 €</strong> pour le premier palier.</p>
+            <p class="palier-total">Étape 1 (fonds, équipe, liaison) : <strong>6 470 €</strong> · Étape 2 (véhicule) : <strong>11 400 €</strong> · Budget chiffré : <strong>17 870 €</strong>, arrondi à <strong>18 000 €</strong> pour le premier palier complet.</p>
 
             <h3 class="palier-subtitle">Mettre une famille à l'abri</h3>
             <p class="palier-lead">Chaque don peut aussi financer directement une prise en charge. Réduction d'impôt de 66 % pour les particuliers.</p>
@@ -2734,7 +2741,7 @@
 
                 <article class="faq-item">
                     <h3>À quoi servira mon don ?</h3>
-                    <p>Votre don contribue d'abord au premier palier de 18 000 € qui lancera le premier secours social : une équipe de 4 bénévoles formés, un véhicule 7 places pour accompagner les familles, les outils de liaison et un fonds pour mettre à l'abri à l'hôtel les 5 premières familles, avec repas et kits d'hygiène, en lien avec le 115 et le CCAS. Il soutient aussi la création du Café Solidaire et de l'Épicerie Solidaire.</p>
+                    <p>Votre don contribue d'abord à la première étape de 6 470 € qui lancera le premier secours social : une équipe de 4 bénévoles formés, les outils de liaison et un fonds pour mettre à l'abri à l'hôtel les 5 premières familles, avec repas et kits d'hygiène, en lien avec le 115 et le CCAS. Les dons suivants financeront un véhicule 7 places pour accompagner les familles (premier palier complet : 18 000 €). Il soutient aussi la création du Café Solidaire et de l'Épicerie Solidaire.</p>
                 </article>
 
                 <article class="faq-item">
@@ -2914,16 +2921,23 @@
                 const response = await fetch('/api/funding');
                 if (!response.ok) return;
                 const data = await response.json();
-                if (!(data.raised > 0)) return; // rien encore : on garde « 18 000 € à réunir »
+                if (!(data.raised > 0)) return; // rien encore : on garde « 6 470 € à réunir »
+                // Étape 1 (sans véhicule) puis premier palier complet
+                const stepReached = !(data.step > 0) || data.raised >= data.step;
+                const target = stepReached ? data.goal : data.step;
+                const percent = Math.min(100, Math.floor((data.raised / target) * 100));
+                document.getElementById('palierLabel').textContent = stepReached ? 'Collecte du premier palier complet' : 'Collecte de la première étape';
                 document.getElementById('palierRaised').textContent = fmt(data.raised);
-                document.getElementById('palierGoalText').innerHTML = 'collectés sur <strong>' + fmt(data.goal) + '</strong>';
-                document.getElementById('palierFill').style.width = data.percent + '%';
+                document.getElementById('palierGoalText').innerHTML = 'collectés sur <strong>' + fmt(target) + '</strong>';
+                document.getElementById('palierFill').style.width = percent + '%';
                 const bar = document.getElementById('palierBar');
-                bar.setAttribute('aria-valuenow', data.percent);
-                bar.setAttribute('aria-valuetext', fmt(data.raised) + ' sur ' + fmt(data.goal));
+                bar.setAttribute('aria-valuenow', percent);
+                bar.setAttribute('aria-valuetext', fmt(data.raised) + ' sur ' + fmt(target));
                 document.getElementById('palierNote').textContent = data.raised >= data.goal
                     ? 'Premier palier atteint : merci ! Vos dons continuent d\'alimenter le fonds de premier secours.'
-                    : data.percent + ' % de l\'objectif : encore ' + fmt(data.goal - data.raised) + ' pour lancer la mise à l\'abri.';
+                    : stepReached
+                        ? 'Première étape atteinte : merci ! Encore ' + fmt(data.goal - data.raised) + ' pour le véhicule 7 places.'
+                        : percent + ' % de la première étape : encore ' + fmt(target - data.raised) + ' pour lancer la mise à l\'abri.';
             } catch (err) {
                 // Jauge facultative : l'objectif reste affiché
             }

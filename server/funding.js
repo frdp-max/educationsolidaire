@@ -23,6 +23,8 @@ function eurosFromEnv(name, fallback) {
 export function getFundingConfig() {
   return {
     goal: eurosFromEnv('FUNDING_GOAL_EUR', 18000),
+    // Première étape sans véhicule (palier intermédiaire, option A du CA n° 2) ; 0 = pas d'étape
+    step: eurosFromEnv('FUNDING_STEP_EUR', 6470),
     offline: eurosFromEnv('FUNDING_OFFLINE_EUR', 0),
     startDate: process.env.FUNDING_START_DATE || '2026-10-01',
   };
@@ -64,13 +66,13 @@ export async function sumHelloAssoPayments(from) {
 }
 
 /**
- * État du palier : { goal, raised, percent, online, updatedAt }.
+ * État du palier : { goal, step, raised, percent, online, updatedAt } (percent rapporté à goal).
  * Mis en cache 10 minutes ; en cas d'indisponibilité de HelloAsso, la dernière valeur connue est conservée.
  */
 export async function getFundingStatus({ now = Date.now() } = {}) {
   if (cache && cache.expiresAt > now) return cache.value;
 
-  const { goal, offline, startDate } = getFundingConfig();
+  const { goal, step, offline, startDate } = getFundingConfig();
   let onlineEuros = null;
 
   if (hasHelloAssoCredentials()) {
@@ -85,6 +87,7 @@ export async function getFundingStatus({ now = Date.now() } = {}) {
   const raised = Math.round((offline + (onlineEuros ?? 0)) * 100) / 100;
   const value = {
     goal,
+    step,
     raised,
     percent: goal > 0 ? Math.min(100, Math.floor((raised / goal) * 100)) : 0,
     online: onlineEuros !== null,
