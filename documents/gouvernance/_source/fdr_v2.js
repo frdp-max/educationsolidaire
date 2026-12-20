@@ -170,7 +170,7 @@ const doc = {
       ['2.11', 'Convoquer et tenir la première AGO (avant le 1er juillet 2027) : approbation du RI, rapport d\'étape, budget, élection d\'administrateurs si candidats', 'P', 'Mai → juin', 'PV d\'AGO + feuille de présence', '80 €'],
     ], [600, 4300, 700, 1200, 1900, 938]],
     ['box', [
-      '**Arbitrage à soumettre au CA : un palier intermédiaire ?** Le PV du CA n° 1 subordonne toute mise à l\'abri au palier complet de 18 000 €, dont 11 400 € pour le véhicule. Si le véhicule n\'est pas financé à mi-2027, le CA peut délibérer sur une activation sans véhicule (transport en commun ou taxi payé par l\'association) dès que sont réunis l\'équipe (1 140 €), la liaison (1 330 €) et le fonds (4 000 €), soit 6 470 €. Toute réaffectation respecte l\'objet de la collecte et les donateurs en sont informés.',
+      '**Arbitrage à soumettre au CA : un palier intermédiaire ?** Le PV du CA n° 1 subordonne toute mise à l\'abri au palier complet de 18 000 €, dont 11 400 € pour le véhicule. Pour ne pas attendre le financement du véhicule, le CA n° 2 peut créer un palier intermédiaire de 6 470 € : l\'équipe (1 140 €), la liaison (1 330 €) et le fonds (4 000 €). Dès ce palier réuni, et sous réserve des autres conditions du protocole, la mise à l\'abri peut être activée sans véhicule (transport en commun ou taxi payé par l\'association) ; les dons suivants financent le véhicule. Toute réaffectation respecte l\'objet de la collecte et les donateurs en sont informés.',
     ], 'warm'],
     ['p', '**Jalon de sortie de phase 2 :** palier réuni ou palier intermédiaire voté · 4 bénévoles engagés et formés à l\'écoute · CCAS rencontré · 2 hôtels prêts à signer · RI adopté · AGO tenue.'],
 
